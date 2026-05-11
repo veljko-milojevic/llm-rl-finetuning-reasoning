@@ -1,0 +1,17 @@
+# Install unsloth first — it resolves CUDA/torch dependencies:
+#   pip install unsloth
+# Then install remaining dependencies:
+#   pip install -r requirements.txt
+
+unsloth
+transformers==4.55.4
+trl==0.22.2
+peft
+datasets>=3.4.1,<4.0.0
+torch
+tensorboard
+pandas
+numpy
+seaborn
+matplotlib
+huggingface_hub

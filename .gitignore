@@ -1,0 +1,35 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model weights and adapters (upload to HuggingFace Hub instead)
+*.safetensors
+*.bin
+adapter_config.json
+adapter_model.*
+
+# Google Drive / Colab credentials
+credentials.json
+token.json
+drive/
+
+# Training outputs (regenerate from code)
+*/logs/
+*/figures/
+*/checkpoints/
+metrics_results/
+imgs/
+
+# Trained model artifacts — upload weights to HuggingFace Hub instead
+gemma-3-*/*/model/
+gemma-3-*/*/output/
+gemma-3-*/*/logs/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
